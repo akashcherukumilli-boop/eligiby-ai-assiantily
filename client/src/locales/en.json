@@ -1,0 +1,110 @@
+{
+  "brand": "Eligify AI",
+  "tagline": "Smart Welfare Eligibility Assessment Platform",
+  "nav": {
+    "home": "Home",
+    "check": "Check Eligibility",
+    "schemes": "Schemes",
+    "assistant": "AI Assistant",
+    "dashboard": "Dashboard",
+    "admin": "Admin",
+    "login": "Sign In",
+    "register": "Register",
+    "logout": "Sign Out"
+  },
+  "hero": {
+    "badge": "B.Tech CSP Initiative • Vedullanarava, Duvvada, Visakhapatnam",
+    "title": "Discover Government Welfare Schemes You Actually Qualify For",
+    "subtitle": "Simple, voice-enabled, multilingual eligibility guidance connecting students, farmers, women, senior citizens, daily wage workers, and families to Central & Andhra Pradesh welfare schemes.",
+    "ctaPrimary": "Start Eligibility Check",
+    "ctaSecondary": "Browse Schemes",
+    "trust1": "Central & AP Schemes",
+    "trust2": "4 Languages Supported",
+    "trust3": "Voice Input & Read-Aloud",
+    "trust4": "AI-Assisted Reasoning"
+  },
+  "how": {
+    "title": "How Eligify AI Works",
+    "subtitle": "Three simple steps to cut through complex eligibility rules and scattered portals.",
+    "step1Title": "Share Basic Profile",
+    "step1Desc": "Answer a quick 4-step guided form covering age, location, occupation, income bracket, and documents you already have.",
+    "step2Title": "Rule Filter + Gemini AI",
+    "step2Desc": "Our deterministic rule engine pre-filters Central and State schemes, then Gemini AI explains why you qualify in your language.",
+    "step3Title": "Checklist & Action",
+    "step3Desc": "Get a clear missing documents checklist, official portal links, and save schemes to track your application progress."
+  },
+  "featured": {
+    "title": "Featured Welfare Schemes",
+    "subtitle": "High-impact Central and Andhra Pradesh programs frequently needed by citizens.",
+    "viewAll": "Explore All Schemes"
+  },
+  "csp": {
+    "badge": "Community Service Project",
+    "title": "Built for Vedullanarava & Duvvada Communities",
+    "subtitle": "Through field awareness in Vedullanarava, Duvvada, Visakhapatnam, we observed how language barriers, scattered portals, and unclear rules prevent eligible citizens from receiving benefits.",
+    "b1": "Students & Youth",
+    "b1Desc": "Post-matric scholarships & fee reimbursement guidance",
+    "b2": "Farmers & Tenants",
+    "b2Desc": "PM-KISAN, Annadata Sukhibhava & e-Crop readiness",
+    "b3": "Women & Households",
+    "b3Desc": "LPG support, education grants & safe housing programs",
+    "b4": "Seniors, Widows & PwDs",
+    "b4Desc": "Social security pensions, health cover & UDID guidance",
+    "b5": "Daily Wage & Vendors",
+    "b5Desc": "e-Shram cards, PM SVANidhi & PM Vishwakarma support",
+    "b6": "EWS & Rural Families",
+    "b6Desc": "Cashless healthcare & simplified document checklists"
+  },
+  "disclaimer": {
+    "title": "Important Verification Disclaimer",
+    "body": "Eligify AI provides educational and community guidance based on illustrative Central and State scheme rules. Always verify the latest eligibility criteria, benefit amounts, and deadlines on official government portals or at your nearest Village/Ward Secretariat (Grama/Ward Sachivalayam) before applying."
+  },
+  "wizard": {
+    "title": "AI Eligibility Assessment Wizard",
+    "subtitle": "Complete 4 short steps to find matching Central & State welfare schemes.",
+    "step1": "Personal & Location",
+    "step2": "Occupation & Income",
+    "step3": "Priority Groups",
+    "step4": "Documents Ready",
+    "next": "Next Step",
+    "back": "Back",
+    "submit": "Assess My Eligibility",
+    "evaluating": "Analyzing schemes with Rule Engine & AI...",
+    "reset": "Start New Assessment",
+    "download": "Download Summary"
+  },
+  "schemes": {
+    "title": "Welfare Scheme Directory",
+    "subtitle": "Search and filter Central & Andhra Pradesh government welfare schemes.",
+    "searchPlaceholder": "Search schemes, categories, or benefits...",
+    "allLevels": "All Levels",
+    "central": "Central",
+    "state": "State (AP)",
+    "allCategories": "All Categories",
+    "resetFilters": "Reset",
+    "viewDetails": "View Details",
+    "save": "Save",
+    "saved": "Saved",
+    "empty": "No schemes match your current filters."
+  },
+  "chat": {
+    "title": "Eligify Voice Assistant",
+    "subtitle": "Ask about eligibility, documents & portals",
+    "placeholder": "Ask in your language or tap mic...",
+    "send": "Send",
+    "listen": "Speak",
+    "listening": "Listening...",
+    "readAloud": "Listen",
+    "greeting": "Namaste! I am Eligify AI. Ask me about Central or Andhra Pradesh welfare schemes, required documents, or how to apply."
+  },
+  "common": {
+    "loading": "Loading...",
+    "retry": "Retry",
+    "officialPortal": "Visit Official Portal",
+    "backToSchemes": "Back to Schemes"
+  },
+  "footer": {
+    "cspNote": "Developed as a B.Tech Community Service Project (CSP) serving citizens of Vedullanarava, Duvvada, Visakhapatnam, Andhra Pradesh.",
+    "rights": "Eligify AI — Civic Welfare Guidance Platform"
+  }
+}
